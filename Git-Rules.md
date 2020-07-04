@@ -1,5 +1,6 @@
 # Git Branching rules
 We are following the **development model** branching mechanism of Vincent Driessen. 
+
 https://nvie.com/posts/a-successful-git-branching-model/
 
 ## master branch
