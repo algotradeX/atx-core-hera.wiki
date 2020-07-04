@@ -1,5 +1,6 @@
 # Git Branching rules
-We are following the **development model** branching mechanism of Vincent Driessen. https://nvie.com/posts/a-successful-git-branching-model/
+We are following the **development model** branching mechanism of Vincent Driessen. 
+https://nvie.com/posts/a-successful-git-branching-model/
 
 ## master branch
 origin/master to be the main branch where the source code of HEAD always reflects a production-ready state.
